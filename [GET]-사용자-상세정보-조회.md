@@ -20,7 +20,7 @@ userId: 사용자의 Id
 {
   "userId": 2,
   "email": "admin@greenbyme.org",
-  "nickName": "string",
+  "nickName": "angelHack",
   "pictureUrl": null,
   "missionInfoList": [
     {
@@ -39,7 +39,7 @@ userId: 사용자의 Id
   "posts": [
     {
       "postId": 24,
-      "nickName": "string",
+      "nickName": "angelHack",
       "picture": "http://ec2-13-58-104-154.us-east-2.compute.amazonaws.com:8080/api/posts/images/KakaoTalk_20190509_010954834.jpg",
       "thumbsUp": 0,
       "title": "인증하기",
