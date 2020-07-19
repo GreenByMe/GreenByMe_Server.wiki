@@ -12,7 +12,7 @@ content-type: application/json
 ## 요청 파라미터
 ```
 postId: 게시물 Id
-```
+```  
 ## 요청 바디
 ```
 {
@@ -22,7 +22,7 @@ postId: 게시물 Id
   "userId": 0
 }
 ```
-
+    
 ## 응답 바디
 ### 변경 성공
 ```
