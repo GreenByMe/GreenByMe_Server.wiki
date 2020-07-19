@@ -18,7 +18,7 @@ userId: 사용자의 Id
 ### 조회 성공
 ```
 {
-  "nickNameSentence": "string",
+  "nickNameSentence": "angelHack",
   "expectTreeSentence": "지금까지 벌써 <br><font color=\"#26B679\">0.0개의 나무를</font><br>심으셨군요!",
   "expectCo2": 0,
   "expectTree": 0,
