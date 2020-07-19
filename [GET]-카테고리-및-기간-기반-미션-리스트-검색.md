@@ -1,7 +1,7 @@
-## 카테고리 및 기간 카테고리 기반 미션 리스트 검색
+## 카테고리 및 기간 기반 미션 리스트 검색
  |메소드|경로|짧은설명|
  |:----:|:---:|:---:|
- |GET|/api/missions/categorys/{category}/daycategory/{datCategory}|카테고리 및 기간 카테고리 기반 미션 리스트 검색|
+ |GET|/api/missions/categorys/{category}/daycategory/{datCategory}|카테고리 및 기간 기반 미션 리스트 검색|
 
 ## 요청 헤더 
 ```
