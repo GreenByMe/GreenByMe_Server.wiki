@@ -30,6 +30,17 @@ userId: 사용자의 Id
     "endDate": "2020-08-18T20:24:11"
   },
   {
+    "missionInfoId": 27,
+    "missionId": 4,
+    "missionPictureUrl": "http://ec2-13-58-104-154.us-east-2.compute.amazonaws.com:8080/api/missions/images/tumblr.jpg",
+    "missionInfoStatus": "IN_PROGRESS",
+    "finishCount": 1,
+    "progress": 0,
+    "remainPeriod": 1,
+    "startDate": "2020-07-19T21:13:53",
+    "endDate": "2020-07-20T21:13:53"
+  },
+  {
     "missionInfoId": 25,
     "missionId": 13,
     "missionPictureUrl": "http://ec2-13-58-104-154.us-east-2.compute.amazonaws.com:8080/api/missions/images/tooth.jpg",
