@@ -1,8 +1,8 @@
  
-## 사용자 미션 리스트 조회
+## 사용자 선택 미션 리스트 조회
  |메소드|경로|짧은설명|
  |:----:|:---:|:---:|
- |GET|/api/missionInfos/users/{userId}|사용자 미션 리스트 조회 |
+ |GET|/api/missionInfos/users/{userId}|사용자 선택 미션 리스트 조회 |
 
 ## 요청 헤더 
 ```
