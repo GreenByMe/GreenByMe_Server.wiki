@@ -20,7 +20,7 @@ userId: 사용자의 Id
 [
   {
     "postId": 24,
-    "nickName": "string",
+    "nickName": "angelHack",
     "picture": "http://ec2-13-58-104-154.us-east-2.compute.amazonaws.com:8080/api/posts/images/KakaoTalk_20190509_010954834.jpg",
     "thumbsUp": 0,
     "title": "인증하기",
@@ -30,7 +30,7 @@ userId: 사용자의 Id
   },
   {
     "postId": 28,
-    "nickName": "string",
+    "nickName": "angelHack",
     "picture": "http://ec2-13-58-104-154.us-east-2.compute.amazonaws.com:8080/api/posts/images/dfdf3123.png",
     "thumbsUp": 0,
     "title": "텀블러 인증",
