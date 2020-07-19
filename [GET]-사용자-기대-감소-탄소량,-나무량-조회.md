@@ -16,7 +16,7 @@ userId: 사용자의 Id
 ```
 
 ## 응답 바디
-### 사용자 기대 감소 탄소량, 나무량 조회 출력
+### 조회 성공
 ```
 {
   "nickNameSentence": "string",
