@@ -11,7 +11,7 @@ content-type: application/json
 
 ## 요청 바디
 ```
-  {
+{
   "email": "string",
   "name": "string",
   "nickname": "string",
@@ -25,7 +25,6 @@ content-type: application/json
 ```
 {
   "id": 7,
-  "message": "user 등록 성공"
 }
 ```
 
