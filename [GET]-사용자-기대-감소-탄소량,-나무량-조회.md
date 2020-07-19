@@ -12,7 +12,6 @@ content-type: application/json
 ## 요청 파라미터
 ```
 userId: 사용자의 Id
-
 ```
 
 ## 응답 바디
