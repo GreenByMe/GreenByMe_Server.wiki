@@ -2,7 +2,7 @@
 ## 사용자 미션 삭제
  |메소드|경로|짧은설명|
  |:----:|:---:|:---:|
- |DELETE|/api/posts/missions/{missionId}|사용자 미션 삭제 |
+ |DELETE|/api/missionInfos/{missionInfo_id}|사용자 미션 삭제 |
 
 ## 요청 헤더 
 ```
