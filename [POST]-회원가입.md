@@ -21,7 +21,7 @@ content-type: application/json
 
 ## 응답 바디
 ### 회원가입 성공
-새로 저장된 user의 ID 값 응답
+새로 저장된 사용자의 ID 값 응답
 ```
 {
   "id": 7,
