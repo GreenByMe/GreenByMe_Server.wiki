@@ -1,8 +1,8 @@
  
-## 사용자 진행중 미션 조회
+## 사용자 진행중 미션 리스트 조회
  |메소드|경로|짧은설명|
  |:----:|:---:|:---:|
- |GET|/api/users/{userId}/missionInfos|사용자 진행중 미션 조회|
+ |GET|/api/users/{userId}/missionInfos|사용자 진행중 미션 리스트 조회|
 
 ## 요청 헤더 
 ```
